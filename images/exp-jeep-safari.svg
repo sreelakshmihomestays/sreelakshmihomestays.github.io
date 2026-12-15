@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="dawnSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13241d"/>
+      <stop offset="52%" stop-color="#9e5a31"/>
+      <stop offset="100%" stop-color="#f5c06f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#dawnSky)"/>
+  <circle cx="880" cy="360" r="95" fill="#fff3cf" opacity="0.9"/>
+  <!-- Sea of clouds below ridge -->
+  <ellipse cx="600" cy="540" rx="680" ry="95" fill="#f9eedb" opacity="0.65"/>
+  <path d="M0 585 Q320 490 660 565 T1200 520 L1200 900 L0 900 Z" fill="#15281f"/>
+  <!-- Classic 4x4 Jeep silhouette on rocky trail -->
+  <g transform="translate(300 420)">
+    <rect x="50" y="80" width="320" height="110" rx="14" fill="#2c4434" stroke="#d8a25e" stroke-width="3"/>
+    <rect x="110" y="15" width="180" height="75" rx="8" fill="#1d2f24" stroke="#d8a25e" stroke-width="3"/>
+    <rect x="135" y="28" width="120" height="48" rx="4" fill="#f7c87e" opacity="0.72"/>
+    <circle cx="120" cy="195" r="44" fill="#0d1511" stroke="#c98a3e" stroke-width="6"/>
+    <circle cx="305" cy="195" r="44" fill="#0d1511" stroke="#c98a3e" stroke-width="6"/>
+    <circle cx="372" cy="128" r="14" fill="#fff0be"/>
+  </g>
+</svg>
